@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* ===== SPACE BACKGROUND ===== */
+body {
+  background: radial-gradient(circle at top, #0b1a35, #020617);
+}
+
+/* ===== FLIP SUPPORT ===== */
+.perspective {
+  perspective: 1000px;
+}
+
+.transform-style {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* HUD glass effect */
+.hud {
+  @apply px-4 py-2 rounded-lg bg-blue-900/40 backdrop-blur-md border border-blue-400/20;
+}
